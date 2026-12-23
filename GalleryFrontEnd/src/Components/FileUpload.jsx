@@ -12,7 +12,7 @@ function FileUpload() {
                 <h1 className="bg-yellow-800 text-xl font-bold px-4 py-2 rounded-lg text-center">
                     File Uploader
                 </h1>
-                <form action="" onSubmit={postData} className="flex  flex-col gap-4">
+                <form action=""  className="flex  flex-col gap-4">
                     <input
                         type="file"
                         className="p-3 rounded-lg mb-20 bg-zinc-800 border-2 border-dashed border-zinc-700 text-zinc-300 cursor-pointer hover:border-yellow-600 transition
