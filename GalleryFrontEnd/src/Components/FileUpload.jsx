@@ -1,9 +1,10 @@
 import { useEffect } from "react";
-
+import axios from 'axios'
 function FileUpload() {
-    async function PostFile(e)
-    {
-        
+    const fileUrl ="backendUlr";
+    const HandleFileUpload=async (e)=>{
+        e.preventDefault();
+        const respose=axios.post(url);
     }
     return (
         <>
