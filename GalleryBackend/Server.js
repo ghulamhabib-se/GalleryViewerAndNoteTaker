@@ -1,4 +1,4 @@
-import express from "express"
+import express from "express";
 import cors from "cors";
 
 const app = express();
@@ -9,7 +9,11 @@ app.use(
     origin: "http://localhost:5173",
   }),
 );
-
+app.use((req, res, next) => {
+  setTimeout(() => {
+    next();
+  }, 3000);
+});
 app.get("/", (req, res) => {
   res.json({ status: "ok" });
 });
