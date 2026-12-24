@@ -8,7 +8,7 @@ export function Navbar() {
         const checkServer = async () => {
             try {
                 // Replace with your Express server URL
-                const response = await fetch('http://localhost:3000');
+                const response = await fetch('http://localhost:8000');
                 setServerState(response.ok);
             } catch (error) {
                 console.log(error);
